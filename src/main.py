@@ -1,7 +1,7 @@
 """tubak: subject decode."""
 import sys
 
-VERSION = "0.3.4"
+VERSION = "0.3.5"
 
 
 def run(argv):
@@ -26,3 +26,6 @@ if __name__ == "__main__":
 
 
 # step 4: internal refactor, no change to output
+
+
+# step 5: internal refactor, no change to output
